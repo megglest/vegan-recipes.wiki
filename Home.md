@@ -1,1 +1,3 @@
-Welcome to the vegan-recipes wiki!
+# Welcome to the vegan recipes repository! 
+
+## Enjoy!
